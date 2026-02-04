@@ -1,0 +1,139 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+  <sys:String x:Key="App.Title">Godineitor</sys:String>
+  <sys:String x:Key="App.Subtitle">La Navaja Godin</sys:String>
+  <sys:String x:Key="Nav.Tools">Herramientas</sys:String>
+  <sys:String x:Key="Nav.Details">Detalle</sys:String>
+
+  <sys:String x:Key="Action.Run">Ejecutar</sys:String>
+  <sys:String x:Key="Action.Configure">Configurar</sys:String>
+  <sys:String x:Key="Action.RestartAsAdmin">Reiniciar como administrador</sys:String>
+  <sys:String x:Key="Action.Language">Idioma</sys:String>
+
+  <sys:String x:Key="Label.AdminStatus">Estado</sys:String>
+  <sys:String x:Key="Label.RequiresAdmin">Requiere administrador</sys:String>
+
+  <sys:String x:Key="Admin.Status.Yes">Modo administrador</sys:String>
+  <sys:String x:Key="Admin.Status.No">Modo usuario</sys:String>
+
+  <sys:String x:Key="Tool.CompressPdf.Title">Comprimir PDF</sys:String>
+  <sys:String x:Key="Tool.CompressPdf.Desc">Reduce el tamaño de archivos PDF manteniendo calidad.</sys:String>
+
+  <sys:String x:Key="Tool.Hash.Title">Generador de Hash</sys:String>
+  <sys:String x:Key="Tool.Hash.Desc">Genera y valida hashes de seguridad para archivos.</sys:String>
+
+  <sys:String x:Key="Tool.ExcelClean.Title">Limpiar Excel</sys:String>
+  <sys:String x:Key="Tool.ExcelClean.Desc">Recrea un XLSX con contenido, gráficos y estilos esenciales.</sys:String>
+
+  <sys:String x:Key="Excel.Clean.Label.Input">Excel de entrada</sys:String>
+  <sys:String x:Key="Excel.Clean.Label.Output">Excel de salida</sys:String>
+  <sys:String x:Key="Excel.Clean.Action.Browse">Buscar</sys:String>
+  <sys:String x:Key="Excel.Clean.Action.Output">Guardar</sys:String>
+  <sys:String x:Key="Excel.Clean.Action.Clean">Limpiar Excel</sys:String>
+  <sys:String x:Key="Excel.Clean.Note">Se recrea el archivo conservando hojas, estilos, tablas y gráficos cuando es posible.</sys:String>
+  <sys:String x:Key="Excel.Clean.Status.Idle">Selecciona un archivo de Excel.</sys:String>
+  <sys:String x:Key="Excel.Clean.Status.Ready">Listo para limpiar.</sys:String>
+  <sys:String x:Key="Excel.Clean.Status.Done">Excel limpiado correctamente.</sys:String>
+  <sys:String x:Key="Excel.Clean.Status.Error">Error al limpiar el Excel.</sys:String>
+
+  <sys:String x:Key="Hash.Label.File">Archivo</sys:String>
+  <sys:String x:Key="Hash.Label.Algorithm">Algoritmo</sys:String>
+  <sys:String x:Key="Hash.Label.Generated">Hash generado</sys:String>
+  <sys:String x:Key="Hash.Label.Expected">Hash esperado</sys:String>
+
+  <sys:String x:Key="Hash.Action.Browse">Buscar</sys:String>
+  <sys:String x:Key="Hash.Action.Generate">Generar</sys:String>
+  <sys:String x:Key="Hash.Action.Validate">Validar</sys:String>
+  <sys:String x:Key="Hash.Action.Copy">Copiar</sys:String>
+
+  <sys:String x:Key="Hash.Status.Idle">Selecciona un archivo para comenzar.</sys:String>
+  <sys:String x:Key="Hash.Status.Ready">Archivo listo.</sys:String>
+  <sys:String x:Key="Hash.Status.Generated">Hash generado correctamente.</sys:String>
+  <sys:String x:Key="Hash.Status.Match">El hash coincide.</sys:String>
+  <sys:String x:Key="Hash.Status.Mismatch">El hash no coincide.</sys:String>
+  <sys:String x:Key="Hash.Status.Copied">Hash copiado al portapapeles.</sys:String>
+  <sys:String x:Key="Hash.Status.Error">Error al procesar el archivo.</sys:String>
+
+  <sys:String x:Key="Tool.PdfSplit.Title">Partir PDF</sys:String>
+  <sys:String x:Key="Tool.PdfSplit.Desc">Divide un PDF en páginas o rangos.</sys:String>
+
+  <sys:String x:Key="Tool.PdfMerge.Title">Unir PDF</sys:String>
+  <sys:String x:Key="Tool.PdfMerge.Desc">Combina varios PDF en uno solo.</sys:String>
+
+  <sys:String x:Key="Pdf.Merge.Action.AddFiles">Agregar PDFs</sys:String>
+  <sys:String x:Key="Pdf.Merge.Action.Output">Salida</sys:String>
+  <sys:String x:Key="Pdf.Merge.Action.Remove">Quitar</sys:String>
+  <sys:String x:Key="Pdf.Merge.Action.Merge">Unir PDF</sys:String>
+  <sys:String x:Key="Pdf.Merge.Label.Output">Archivo de salida</sys:String>
+  <sys:String x:Key="Pdf.Merge.Status.Idle">Agrega archivos para unir.</sys:String>
+  <sys:String x:Key="Pdf.Merge.Status.Ready">Listo para unir.</sys:String>
+  <sys:String x:Key="Pdf.Merge.Status.Done">PDF unido correctamente.</sys:String>
+  <sys:String x:Key="Pdf.Merge.Status.Error">Error al unir PDFs.</sys:String>
+
+  <sys:String x:Key="Pdf.Split.Label.Input">PDF de entrada</sys:String>
+  <sys:String x:Key="Pdf.Split.Label.Output">Carpeta de salida</sys:String>
+  <sys:String x:Key="Pdf.Split.Label.Range">Rango de páginas (opcional)</sys:String>
+  <sys:String x:Key="Pdf.Split.Label.RangeHint">Inicio / Fin</sys:String>
+  <sys:String x:Key="Pdf.Split.Action.Browse">Buscar</sys:String>
+  <sys:String x:Key="Pdf.Split.Action.Output">Carpeta</sys:String>
+  <sys:String x:Key="Pdf.Split.Action.Split">Partir PDF</sys:String>
+  <sys:String x:Key="Pdf.Split.Status.Idle">Selecciona un PDF.</sys:String>
+  <sys:String x:Key="Pdf.Split.Status.Ready">Listo para partir.</sys:String>
+  <sys:String x:Key="Pdf.Split.Status.Done">PDF partido correctamente.</sys:String>
+  <sys:String x:Key="Pdf.Split.Status.Error">Error al partir PDF.</sys:String>
+
+  <sys:String x:Key="Pdf.Compress.Label.Input">PDF de entrada</sys:String>
+  <sys:String x:Key="Pdf.Compress.Label.Output">PDF de salida</sys:String>
+  <sys:String x:Key="Pdf.Compress.Action.Browse">Buscar</sys:String>
+  <sys:String x:Key="Pdf.Compress.Action.Output">Guardar</sys:String>
+  <sys:String x:Key="Pdf.Compress.Action.Compress">Comprimir PDF</sys:String>
+  <sys:String x:Key="Pdf.Compress.Label.Quality">Calidad</sys:String>
+  <sys:String x:Key="Pdf.Compress.Note">Selecciona la calidad de compresión deseada.</sys:String>
+  <sys:String x:Key="Pdf.Compress.Status.Idle">Selecciona un PDF para comprimir.</sys:String>
+  <sys:String x:Key="Pdf.Compress.Status.Ready">Listo para comprimir.</sys:String>
+  <sys:String x:Key="Pdf.Compress.Status.Done">PDF comprimido correctamente.</sys:String>
+  <sys:String x:Key="Pdf.Compress.Status.Error">Error al comprimir PDF.</sys:String>
+
+  <sys:String x:Key="Tool.SystemTools.Title">Herramientas del Sistema</sys:String>
+  <sys:String x:Key="Tool.SystemTools.Desc">Limpieza de temporales, caché y herramientas de diagnóstico del sistema.</sys:String>
+
+  <sys:String x:Key="Temp.Clean.Action.SelectAll">Seleccionar todo</sys:String>
+  <sys:String x:Key="Temp.Clean.Action.Clear">Limpiar selección</sys:String>
+  <sys:String x:Key="Temp.Clean.Action.Clean">Eliminar temporales</sys:String>
+
+  <sys:String x:Key="Temp.Clean.Label.Files">Archivos</sys:String>
+  <sys:String x:Key="Temp.Clean.Label.Directories">Carpetas</sys:String>
+  <sys:String x:Key="Temp.Clean.Label.Errors">Errores</sys:String>
+
+  <sys:String x:Key="Temp.Clean.Status.Idle">Selecciona los elementos a limpiar.</sys:String>
+  <sys:String x:Key="Temp.Clean.Status.Done">Limpieza completada.</sys:String>
+  <sys:String x:Key="Temp.Clean.Status.Partial">Limpieza completada con errores.</sys:String>
+
+  <sys:String x:Key="Temp.Target.UserTemp.Title">Temporales del usuario</sys:String>
+  <sys:String x:Key="Temp.Target.UserTemp.Desc">Archivos temporales en perfil de usuario.</sys:String>
+  <sys:String x:Key="Temp.Target.WindowsTemp.Title">Temporales de Windows</sys:String>
+  <sys:String x:Key="Temp.Target.WindowsTemp.Desc">Archivos temporales del sistema.</sys:String>
+  <sys:String x:Key="Temp.Target.Edge.Title">Caché de Microsoft Edge</sys:String>
+  <sys:String x:Key="Temp.Target.Edge.Desc">Caché y code cache del navegador Edge.</sys:String>
+  <sys:String x:Key="Temp.Target.Chrome.Title">Caché de Google Chrome</sys:String>
+  <sys:String x:Key="Temp.Target.Chrome.Desc">Caché y code cache de Chrome.</sys:String>
+  <sys:String x:Key="Temp.Target.Firefox.Title">Caché de Mozilla Firefox</sys:String>
+  <sys:String x:Key="Temp.Target.Firefox.Desc">Cache2 de perfiles de Firefox.</sys:String>
+  <sys:String x:Key="Temp.Target.Opera.Title">Caché de Opera</sys:String>
+  <sys:String x:Key="Temp.Target.Opera.Desc">Caché y code cache de Opera.</sys:String>
+
+  <sys:String x:Key="System.Tools.Label.Commands">Comandos de sistema</sys:String>
+  <sys:String x:Key="System.Tools.Action.Sfc">Ejecutar SFC /scannow</sys:String>
+  <sys:String x:Key="System.Tools.Action.Dism">Ejecutar DISM</sys:String>
+  <sys:String x:Key="System.Tools.Action.Ipconfig">Ejecutar ipconfig /release</sys:String>
+  <sys:String x:Key="System.Tools.Action.IpconfigRenew">Ejecutar ipconfig /renew</sys:String>
+  <sys:String x:Key="System.Tools.Label.Output">Salida del comando</sys:String>
+  <sys:String x:Key="System.Tools.Status.Running">Ejecutando comando...</sys:String>
+  <sys:String x:Key="Temp.Clean.Status.Running">Limpiando archivos...</sys:String>
+  <sys:String x:Key="Temp.Clean.Status.Complete">Limpieza completada.</sys:String>
+  <sys:String x:Key="Temp.Clean.Status.Error">Error durante la limpieza.</sys:String>
+
+
+
+</ResourceDictionary>
